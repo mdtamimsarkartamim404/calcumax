@@ -1,0 +1,7 @@
+{
+  "name": "Copy of TruckScale Pro - Offline Weight Management",
+  "description": "A professional, offline-first weight management application designed for truck weighing businesses, featuring a multi-touch calculator, driver CRM, and comprehensive transaction analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
